@@ -1,0 +1,358 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4dfd6;
+    color: #334155;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #e25417;
+    ;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ea7973, #d61f15);
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 20%;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+
+}
+
+nav ul li {
+    color: #1a365d;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.hero-section {
+    display: flex;
+    gap: 10%;
+    width: 75%;
+    height: 650px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 60px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) display: flex;
+    align-items: center;
+
+
+
+}
+
+.hero-section1 {
+    width: 55%;
+}
+
+.badge {
+    background: linear-gradient(135deg, #ea7973, #d61f15);
+    color: #eff0f3;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #1e293b;
+    margin: 20px 0;
+}
+
+.button-group {
+    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ea7973, #d61f15);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: none;
+    font-weight: bold;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+    color: linear-gradient(135deg, #ea7973, #d61f15);
+
+}
+
+.stat {
+    align-items: center;
+    justify-content: center;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) border-radius: 30px;
+    border-radius: 20%;
+
+
+}
+
+.hero-section2 {
+    width: 40%;
+}
+
+.image-box {}
+
+.image-box img {
+    width: 100%;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    /* super important */
+    border-radius: 20px;
+}
+
+.about-section {
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+    /* Fond légèrement gris pour détacher la section */
+}
+
+.about-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1e293b;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Deux colonnes égales */
+    gap: 25px;
+    /* Espace entre les cartes */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    /* Ombre douce */
+}
+
+.card h3 {
+    color: #1e293b;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: #475569;
+    line-height: 1.6;
+    /* Pour une meilleure lisibilité du texte */
+    font-size: 0.95rem;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.section {
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/* Grille Projets */
+.projets-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+
+    transform: translateY(-10px);
+
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+
+    hover {
+        transform: translateY(-12px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-10px);
+
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+/* Stats */
+.profil-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Contact */
+.contact-section {
+    background: linear-gradient(135deg, #ea7973, #d61f15);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 20px;
+    margin-top: 40px;
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+    place-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-buttons {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    background: white;
+    color: #e13a14;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+
+.joli {
+
+    /* 1. Définit le dégradé comme arrière-plan */
+    background: linear-gradient(135deg, #ea7973, #d61f15);
+
+    /* 2. Découpe l'arrière-plan pour qu'il ne s'affiche que sur la forme du texte */
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* 3. Rend la couleur du texte transparente pour laisser voir l'arrière-plan */
+    color: transparent;
+
+}
+
+.projets-container {
+    transition: all 0.4s ease-out;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.projets-container:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.projets-container:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+
+.projets-container {
+    transition: all 0.4s ease-out;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.projets-container:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.projets-container:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
